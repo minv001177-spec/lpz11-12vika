@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}О сайте - Мой блог{% endblock %}
+
+{% block content %}
+    <div class="full-article">
+        <h1>ℹ️ О сайте</h1>
+        
+        <div class="full-article-content">
+            <p><strong>Название:</strong> Мой блог</p>
+            <p><strong>Создан:</strong> Апрель 2026 года</p>
+            <p><strong>Автор:</strong> Студентка 2 курса</p>
+            <p><strong>Технологии:</strong></p>
+            <ul style="margin-left: 20px;">
+                <li>Python 3.x</li>
+                <li>Flask — микрофреймворк</li>
+                <li>Jinja2 — шаблонизация</li>
+                <li>HTML5 + CSS3</li>
+            </ul>
+            <p><strong>О чём этот блог:</strong></p>
+            <p>Здесь я делюсь своим опытом изучения программирования, рассказываю о том, что узнала сама, и сохраняю полезные заметки для будущего.</p>
+            <p>Все статьи написаны мной лично на основе реального опыта.</p>
+        </div>
+        
+        <a href="/" class="back-link">← Назад к статьям</a>
+    </div>
+{% endblock %}
